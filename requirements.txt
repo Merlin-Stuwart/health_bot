@@ -1,0 +1,21 @@
+fastapi
+uvicorn
+python-telegram-bot>=21
+requests
+mysql-connector-python
+pillow
+
+# health_bot/
+# │
+# ├── main.py              👈 UPDATED (photo analyse added)
+# ├── ollama_client.py     👈 NEW (image → calories)
+# ├── config.py
+# ├── db.py
+# ├── health_logic.py
+# ├── requirements.txt
+# └── health.db
+
+
+# myhealth_stu_bot
+
+# uvicorn main:app --port 8888
